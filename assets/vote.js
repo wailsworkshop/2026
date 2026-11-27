@@ -84,7 +84,7 @@ const PAPERS = [
 {
     "id": "P3.4",
     "cat": "short",
-    "title": "Epistemic Ownership in AI-Mediated Education: Governing Delegation, Learning, and Assessment",
+    "title": "Same Performance, Different Process: Epistemic Ownership in AI-Mediated Education",
     "authors": "Jorge Alberto Fábrega Lacoa"
 },
 {
