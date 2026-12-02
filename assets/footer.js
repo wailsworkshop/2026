@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <a href="https://www.youtube.com/@wailsworkshop"
           target="_blank" rel="noopener noreferrer">
           <img src="img/social/youtube.png" width="30" height="30"
-              alt="Watch the Waiting for WAILS webinar on YouTube"
+              alt="Watch the WAILS videos on YouTube"
               style="display: block">
         </a>
 
